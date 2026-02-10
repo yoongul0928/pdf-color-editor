@@ -16,6 +16,7 @@ export default function RootLayout({
     <html lang="ko" className="dark">
       <body className="antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   );
